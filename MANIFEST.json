@@ -1,13 +1,13 @@
 {
   "name": "live-monitor-workbench",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "packaged_on": "2026-12-06",
   "validation": {
     "app_tests_passed": 47,
     "skill_validator_passed": true,
     "prepare_install_test_passed": true,
     "dependency_download_install_tested": false,
-    "github_actions_executed": false
+    "github_actions_executed": true
   },
   "sha256": {
     ".github/workflows/test.yml": "dbef59e742607b0f38d568a20d9fa0640e2c5bab937527439f1a0d359b242880",
