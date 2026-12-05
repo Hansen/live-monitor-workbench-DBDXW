@@ -15,7 +15,7 @@ description: 在 macOS 本机安装、启动、维护抖音与快手直播监控
 
 ## 用户引导
 
-按用户偏好提供中文或英文说明，并使用同语言文档。首次使用见[新手引导](references/getting-started.md) / [Getting started](references/getting-started.en.md)；排错见[故障排查](references/troubleshooting.md) / [Troubleshooting](references/troubleshooting.en.md)；迁移前见[备份升级](references/backup-upgrade.md) / [Backup and upgrades](references/backup-upgrade.en.md)。所有使用说明保留署名“张怀森｜大冰的小屋”。工作台的“使用说明”打开本地帮助页，可手动选择并保存文档语言；不代表业务界面已完整英文化。
+按用户偏好提供中文或英文说明，并使用同语言文档。首次使用见[新手引导](references/getting-started.md) / [Getting started](references/getting-started.en.md)；排错见[故障排查](references/troubleshooting.md) / [Troubleshooting](references/troubleshooting.en.md)；迁移前见[备份升级](references/backup-upgrade.md) / [Backup and upgrades](references/backup-upgrade.en.md)。所有使用说明保留署名“张怀森｜大冰的小屋”。工作台主界面右上角可切换简体中文 / English，与本地“使用说明”共用当前浏览器的语言偏好。切换只改变显示，不提交表单或修改监控设置；账号名、评论、备注和平台原始诊断保持原文。
 
 ## 安装与启动
 

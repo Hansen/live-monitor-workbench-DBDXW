@@ -18,4 +18,4 @@
 
 若修改发行版文件，应重新生成 `MANIFEST.json` 的 SHA-256 清单（除该文件本身外的仓库文件），再执行发布检查。GitHub CI 只跑离线测试，不含真实账号 Cookie、浏览器登录或平台压力请求。当前主要运行环境是 macOS，Linux CI 只验证源码和隔离测试，Windows 未支持。
 
-本地帮助页为 `static/help.html`，不请求账号或会话 API。语言偏好键为 `live-monitor-help-language`，仅保存 zh / en。修改帮助入口不应改变监控状态。
+主界面通过 `static/i18n.js` 翻译受控界面文本与模板静态片段，插入的用户内容不参与翻译；后台消息仅精确匹配已知提示，保留其余原文。`static/language-ui.js` 更新静态标签与当前视图，不提交表单或重置未保存输入。本地帮助页 `static/help.html` 不请求账号或会话 API。主界面和帮助页共用语言偏好键 `live-monitor-language`，仅保存 zh / en；兼容读取旧帮助键 `live-monitor-help-language`。通过 storage 事件同步同源页面；浏览器禁用存储时仍可切换，但不会记忆。日期、时间和数字按显示语言格式化，原始数据和导出格式不变。

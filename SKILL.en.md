@@ -30,7 +30,7 @@ Kuaishou uses a dedicated browser profile. Manual login and background mode shar
 
 Deletion permanently removes session media. Show the exact session, file count, and size before an authorized deletion.
 
-Local Help allows a saved zh / en preference. This affects documentation, not the entire business UI. Runtime and browser diagnostics can remain Chinese.
+The top-right Language selector switches the workbench UI and local User guide between zh / en and remembers the preference in the current browser. It changes display only, without submitting forms or changing monitoring settings. Account names, comments, notes, and raw platform diagnostics retain their original text.
 
 ## Validation limits
 

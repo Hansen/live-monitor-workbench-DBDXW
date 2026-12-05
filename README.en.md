@@ -10,7 +10,7 @@ Monitor selected Douyin and Kuaishou accounts on your Mac. When a successful che
 
 [Download a release](https://github.com/Hansen/live-monitor-workbench-DBDXW/releases/latest) · [Automated tests](https://github.com/Hansen/live-monitor-workbench-DBDXW/actions/workflows/test.yml) · [Report an issue](https://github.com/Hansen/live-monitor-workbench-DBDXW/issues)
 
-> Currently supports **macOS**. The application UI is primarily in Chinese; the documentation is available in Chinese and English. Login requirements, CAPTCHAs, and rate limits can prevent capture. Complete recordings and a complete comment history are not guaranteed.
+> Currently supports **macOS**. The workbench UI and guides support Simplified Chinese / English and remember the choice in the current browser. Login requirements, CAPTCHAs, and rate limits can prevent capture. Complete recordings and a complete comment history are not guaranteed.
 
 ## Guides and onboarding
 
@@ -24,7 +24,7 @@ Every usage document includes Chinese / English links and the credit “张怀�
 | Preserve history, move, upgrade, or remove | [Backup and upgrades](references/backup-upgrade.en.md) |
 | Implementation and test boundaries | [Maintenance](references/architecture.en.md) |
 
-Top-right **使用说明** (Help) opens a local bilingual guide with a 简体中文 / English selector remembered in the same browser. This selects documentation language only; the business UI is still primarily Chinese. First-time users should verify a real session using the getting-started guide.
+Use **Language** at the top right to switch between 简体中文 / English. The UI and local **User guide** share the preference across reloads and reopened pages; open pages on the same origin synchronize. Account names, comments, notes, and raw platform diagnostics keep their original text. Switching does not change monitoring, recording, or unsaved form values. Choose again after clearing site data, changing browsers, or using a different address. First-time users should verify a real session using the getting-started guide.
 
 ## Features
 
@@ -210,7 +210,7 @@ cd assets/workbench
 PYTHONDONTWRITEBYTECODE=1 "$HOME/Applications/LiveMonitorWorkbench/.venv/bin/python" -m unittest discover -s tests -v
 ```
 
-The 47 tests use temporary databases, mocked platform responses, and local video. They cover FFmpeg writes, comment deduplication and timing, Douyin window recovery, pause protection, and service recovery; they do not contact real live platforms. GitHub Actions runs the release check and these tests. See [the test page](https://github.com/Hansen/live-monitor-workbench-DBDXW/actions/workflows/test.yml) for the latest results. Passing tests does not prove that a real account has passed platform verification.
+The 49 tests (including language preferences and user-content preservation) use temporary databases, mocked platform responses, and local video. They cover FFmpeg writes, comment deduplication and timing, Douyin window recovery, pause protection, and service recovery; they do not contact real live platforms. GitHub Actions runs the release check and these tests. See [the test page](https://github.com/Hansen/live-monitor-workbench-DBDXW/actions/workflows/test.yml) for the latest results. Passing tests does not prove that a real account has passed platform verification.
 
 After changing repository files, update the SHA-256 file list in `MANIFEST.json` before running the release check. See [architecture](references/architecture.en.md) and [operations](references/operations.en.md) for maintenance details.
 

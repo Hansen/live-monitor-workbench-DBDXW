@@ -10,7 +10,7 @@
 
 [下载发布包](https://github.com/Hansen/live-monitor-workbench-DBDXW/releases/latest) · [自动测试](https://github.com/Hansen/live-monitor-workbench-DBDXW/actions/workflows/test.yml) · [反馈问题](https://github.com/Hansen/live-monitor-workbench-DBDXW/issues)
 
-> 当前支持 **macOS**。工作台界面主要为中文，本页提供中英文使用说明。平台登录、验证码和限流可能阻止采集；不保证绝对不漏录或获取全部评论。
+> 当前支持 **macOS**。工作台主界面和使用说明均可切换简体中文 / English，并记住当前浏览器的选择。平台登录、验证码和限流可能阻止采集；不保证绝对不漏录或获取全部评论。
 
 ## 使用文档与新手引导
 
@@ -24,7 +24,7 @@
 | 保护历史数据、迁移、升级或卸载 | [备份与升级](references/backup-upgrade.md) |
 | 实现细节与测试边界 | [维护说明](references/architecture.md) |
 
-工作台右上角“使用说明”打开本地双语帮助页，可选择简体中文 / English，同一浏览器会记住选择。这个选择只控制帮助文档，业务界面仍主要为中文。首次使用建议按“新手引导”完成一场真实直播的验收。
+工作台右上角“语言 / Language”可切换简体中文 / English；主界面与本地“使用说明”共用语言偏好，刷新或重新打开后仍保留。同一来源的已打开页面会同步切换。账号名、评论、备注和平台原始诊断保持原文；切换不会改变监控、录制或未保存的表单内容。清除网站数据、使用另一浏览器或更换访问地址后需重新选择。首次使用建议按“新手引导”完成一场真实直播的验收。
 
 ## 能做什么
 
@@ -210,7 +210,7 @@ cd assets/workbench
 PYTHONDONTWRITEBYTECODE=1 "$HOME/Applications/LiveMonitorWorkbench/.venv/bin/python" -m unittest discover -s tests -v
 ```
 
-测试使用临时数据库、模拟平台响应和本地视频，覆盖 47 项行为，包括 FFmpeg 写入、评论去重和定位、抖音窗口恢复、暂停保护和服务恢复；不会访问真实直播平台。GitHub Actions 执行发布检查及这些测试，可在[测试页](https://github.com/Hansen/live-monitor-workbench-DBDXW/actions/workflows/test.yml)查看最新结果。通过测试不代表当前账号已通过平台验证。
+测试使用临时数据库、模拟平台响应和本地视频，覆盖 49 项行为（含语言偏好和用户内容保护），包括 FFmpeg 写入、评论去重和定位、抖音窗口恢复、暂停保护和服务恢复；不会访问真实直播平台。GitHub Actions 执行发布检查及这些测试，可在[测试页](https://github.com/Hansen/live-monitor-workbench-DBDXW/actions/workflows/test.yml)查看最新结果。通过测试不代表当前账号已通过平台验证。
 
 修改仓库文件后需更新 `MANIFEST.json` 的 SHA-256 清单，才能通过发布检查。实现细节见[维护说明](references/architecture.md)，操作细节见[运行说明](references/operations.md)。
 

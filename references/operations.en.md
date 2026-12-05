@@ -53,6 +53,6 @@ Fresh defaults: 60-second polling, 30-minute segments, 3 GB disk reserve, 90-sec
 
 ## Language and data locations
 
-Top-right **使用说明** opens `/help.html`. Choose 简体中文 / English; the preference is stored locally in that browser. Another browser or cleared site data requires choosing again. Repository guides have language links at the top. The main business UI remains primarily Chinese.
+The top-right **Language** selector switches the main UI between 简体中文 / English. **User guide** opens `/help.html` with the same preference. The UI and guide share local browser storage, synchronize open pages on the same origin, and retain the choice after reload or reopening. Choose again in a different browser, at a different address, or after clearing site data. Switching does not submit forms or change monitoring, recording, or unsaved inputs. Account names, comments, notes, and raw platform diagnostics stay unchanged. Repository guides have language links at the top.
 
 Private runtime data includes `data/workbench.sqlite3`, `data/profiles/`, `data/browser_sessions/`, and `data/browser_probes/`. Recordings default to `recordings/`. Keep them outside GitHub uploads. See [backup and upgrades](backup-upgrade.en.md).

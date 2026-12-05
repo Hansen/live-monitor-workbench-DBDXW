@@ -22,7 +22,7 @@ Run in Terminal:
 /bin/zsh "$HOME/Applications/LiveMonitorWorkbench/启动工作台.command"
 ```
 
-Your browser should open `http://localhost:8765/` and display **直播监控工作台** (Live Monitor Workbench). The account list starts empty. The top-right **使用说明** (Help) opens a local bilingual guide. It can remember your language in the same browser.
+Your browser should open `http://localhost:8765/` and display **直播监控工作台** (Live Monitor Workbench). The account list starts empty. Use **语言 / Language** at the top right to select 简体中文 / English. The UI and local **User guide** share the choice and remember it in the same browser.
 
 ## 3. Add one account first
 
