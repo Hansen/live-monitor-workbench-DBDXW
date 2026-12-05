@@ -5,6 +5,8 @@ description: 在 macOS 本机安装、启动、维护抖音与快手直播监控
 
 # 直播监控工作台
 
+署名：张怀森｜大冰的小屋
+
 本技能包含可运行的本地工作台源码，位于 `assets/workbench/`。面向 macOS、Python 3.11+、Google Chrome、FFmpeg；首次安装需要网络。默认监听 `http://localhost:8765/`。
 
 ## 安装与启动

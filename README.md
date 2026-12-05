@@ -2,9 +2,11 @@
 
 **简体中文** | [English](README.en.md)
 
+**署名：张怀森｜大冰的小屋**
+
 在 Mac 上监控指定的抖音、快手直播账号：检测开播后自动录像，并采集页面可见评论与指标。包含可安装的 Codex Skill 和完整本地工作台源码，无需部署云端服务器。
 
-[下载发布包](https://github.com/Hansen/live-monitor-workbench/releases/latest) · [自动测试](https://github.com/Hansen/live-monitor-workbench/actions/workflows/test.yml) · [反馈问题](https://github.com/Hansen/live-monitor-workbench/issues)
+[下载发布包](https://github.com/Hansen/live-monitor-workbench-DBDXW/releases/latest) · [自动测试](https://github.com/Hansen/live-monitor-workbench-DBDXW/actions/workflows/test.yml) · [反馈问题](https://github.com/Hansen/live-monitor-workbench-DBDXW/issues)
 
 > 当前支持 **macOS**。工作台界面主要为中文，本页提供中英文使用说明。平台登录、验证码和限流可能阻止采集；不保证绝对不漏录或获取全部评论。
 
@@ -56,7 +58,7 @@ git --version
 
 ```sh
 mkdir -p "$HOME/.codex/skills"
-git clone https://github.com/Hansen/live-monitor-workbench.git "$HOME/.codex/skills/live-monitor-workbench"
+git clone https://github.com/Hansen/live-monitor-workbench-DBDXW.git "$HOME/.codex/skills/live-monitor-workbench"
 ```
 
 完成后，下面这个文件应存在：
@@ -67,7 +69,7 @@ git clone https://github.com/Hansen/live-monitor-workbench.git "$HOME/.codex/ski
 
 如果你自定义了 `CODEX_HOME`，请改用该目录下的 `skills/live-monitor-workbench`。如果目标目录已经存在，先确认是否安装过本 Skill，不要覆盖它。
 
-**不用 Git 的方式：**从[发布页](https://github.com/Hansen/live-monitor-workbench/releases/latest)下载 ZIP，解压后把 `live-monitor-workbench` 文件夹放进 `~/.codex/skills/`。不要多套一层同名目录。`.skill` 与发布 ZIP 的内容相同；Codex 可使用上述解压安装方式，不要求系统能直接打开 `.skill` 扩展名。
+**不用 Git 的方式：**从[发布页](https://github.com/Hansen/live-monitor-workbench-DBDXW/releases/latest)下载 ZIP，解压后把 `live-monitor-workbench` 文件夹放进 `~/.codex/skills/`。不要多套一层同名目录。`.skill` 与发布 ZIP 的内容相同；Codex 可使用上述解压安装方式，不要求系统能直接打开 `.skill` 扩展名。
 
 ## 第二步：安装工作台
 
@@ -192,7 +194,7 @@ cd assets/workbench
 PYTHONDONTWRITEBYTECODE=1 "$HOME/Applications/LiveMonitorWorkbench/.venv/bin/python" -m unittest discover -s tests -v
 ```
 
-测试使用临时数据库、模拟平台响应和本地视频，覆盖 47 项行为，包括 FFmpeg 写入、评论去重和定位、抖音窗口恢复、暂停保护和服务恢复；不会访问真实直播平台。GitHub Actions 执行发布检查及这些测试，可在[测试页](https://github.com/Hansen/live-monitor-workbench/actions/workflows/test.yml)查看最新结果。通过测试不代表当前账号已通过平台验证。
+测试使用临时数据库、模拟平台响应和本地视频，覆盖 47 项行为，包括 FFmpeg 写入、评论去重和定位、抖音窗口恢复、暂停保护和服务恢复；不会访问真实直播平台。GitHub Actions 执行发布检查及这些测试，可在[测试页](https://github.com/Hansen/live-monitor-workbench-DBDXW/actions/workflows/test.yml)查看最新结果。通过测试不代表当前账号已通过平台验证。
 
 修改仓库文件后需更新 `MANIFEST.json` 的 SHA-256 清单，才能通过发布检查。实现细节见[维护说明](references/architecture.md)，操作细节见[运行说明](references/operations.md)。
 
@@ -200,4 +202,4 @@ PYTHONDONTWRITEBYTECODE=1 "$HOME/Applications/LiveMonitorWorkbench/.venv/bin/pyt
 
 第三方依赖、Chrome、FFmpeg 和 Node.js 由安装器或用户另行安装，各自遵循其许可。本项目目前尚未选择开源 LICENSE；公开可见不等于已经授予任意再分发许可。
 
-遇到问题请在 [Issues](https://github.com/Hansen/live-monitor-workbench/issues) 提供 macOS 版本、安装阶段和脱敏错误信息。不要提交 Cookie、验证码、登录二维码、含签名的视频流地址或完整账号数据库。
+遇到问题请在 [Issues](https://github.com/Hansen/live-monitor-workbench-DBDXW/issues) 提供 macOS 版本、安装阶段和脱敏错误信息。不要提交 Cookie、验证码、登录二维码、含签名的视频流地址或完整账号数据库。

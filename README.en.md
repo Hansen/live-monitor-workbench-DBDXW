@@ -2,9 +2,11 @@
 
 [简体中文](README.md) | **English**
 
+**Author: 张怀森｜大冰的小屋**
+
 Monitor selected Douyin and Kuaishou accounts on your Mac. When a successful check detects a live stream, the workbench can record it automatically and collect comments and metrics visible on the page. This repository includes an installable Codex Skill and the complete local application source. No cloud server is required.
 
-[Download a release](https://github.com/Hansen/live-monitor-workbench/releases/latest) · [Automated tests](https://github.com/Hansen/live-monitor-workbench/actions/workflows/test.yml) · [Report an issue](https://github.com/Hansen/live-monitor-workbench/issues)
+[Download a release](https://github.com/Hansen/live-monitor-workbench-DBDXW/releases/latest) · [Automated tests](https://github.com/Hansen/live-monitor-workbench-DBDXW/actions/workflows/test.yml) · [Report an issue](https://github.com/Hansen/live-monitor-workbench-DBDXW/issues)
 
 > Currently supports **macOS**. The application UI is primarily in Chinese; the documentation is available in Chinese and English. Login requirements, CAPTCHAs, and rate limits can prevent capture. Complete recordings and a complete comment history are not guaranteed.
 
@@ -56,7 +58,7 @@ Run in Terminal:
 
 ```sh
 mkdir -p "$HOME/.codex/skills"
-git clone https://github.com/Hansen/live-monitor-workbench.git "$HOME/.codex/skills/live-monitor-workbench"
+git clone https://github.com/Hansen/live-monitor-workbench-DBDXW.git "$HOME/.codex/skills/live-monitor-workbench"
 ```
 
 This file should now exist:
@@ -67,7 +69,7 @@ This file should now exist:
 
 If you customized `CODEX_HOME`, use `skills/live-monitor-workbench` inside that directory instead. If the destination already exists, check whether the Skill is already installed; do not overwrite it.
 
-**Without Git:** download the ZIP from the [release page](https://github.com/Hansen/live-monitor-workbench/releases/latest), extract it, and place the `live-monitor-workbench` folder inside `~/.codex/skills/`. Avoid an extra nested folder with the same name. The `.skill` file contains the same files as the release ZIP; Codex can use the extraction method above, so your OS does not need a file association for `.skill`.
+**Without Git:** download the ZIP from the [release page](https://github.com/Hansen/live-monitor-workbench-DBDXW/releases/latest), extract it, and place the `live-monitor-workbench` folder inside `~/.codex/skills/`. Avoid an extra nested folder with the same name. The `.skill` file contains the same files as the release ZIP; Codex can use the extraction method above, so your OS does not need a file association for `.skill`.
 
 ## Step 2: Install the workbench
 
@@ -192,7 +194,7 @@ cd assets/workbench
 PYTHONDONTWRITEBYTECODE=1 "$HOME/Applications/LiveMonitorWorkbench/.venv/bin/python" -m unittest discover -s tests -v
 ```
 
-The 47 tests use temporary databases, mocked platform responses, and local video. They cover FFmpeg writes, comment deduplication and timing, Douyin window recovery, pause protection, and service recovery; they do not contact real live platforms. GitHub Actions runs the release check and these tests. See [the test page](https://github.com/Hansen/live-monitor-workbench/actions/workflows/test.yml) for the latest results. Passing tests does not prove that a real account has passed platform verification.
+The 47 tests use temporary databases, mocked platform responses, and local video. They cover FFmpeg writes, comment deduplication and timing, Douyin window recovery, pause protection, and service recovery; they do not contact real live platforms. GitHub Actions runs the release check and these tests. See [the test page](https://github.com/Hansen/live-monitor-workbench-DBDXW/actions/workflows/test.yml) for the latest results. Passing tests does not prove that a real account has passed platform verification.
 
 After changing repository files, update the SHA-256 file list in `MANIFEST.json` before running the release check. See [architecture](references/architecture.md) and [operations](references/operations.md) for maintenance details (both currently in Chinese).
 
@@ -200,4 +202,4 @@ After changing repository files, update the SHA-256 file list in `MANIFEST.json`
 
 Third-party dependencies, Chrome, FFmpeg, and Node.js are installed separately and retain their respective licenses. This project does not currently specify an open-source LICENSE; public visibility alone does not grant unrestricted redistribution rights.
 
-When reporting an [issue](https://github.com/Hansen/live-monitor-workbench/issues), include your macOS version, installation stage, and a sanitized error message. Do not include cookies, verification codes, login QR codes, signed video stream URLs, or a complete account database.
+When reporting an [issue](https://github.com/Hansen/live-monitor-workbench-DBDXW/issues), include your macOS version, installation stage, and a sanitized error message. Do not include cookies, verification codes, login QR codes, signed video stream URLs, or a complete account database.
