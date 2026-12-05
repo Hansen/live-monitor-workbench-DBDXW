@@ -12,7 +12,8 @@
   "sha256": {
     ".github/workflows/test.yml": "dbef59e742607b0f38d568a20d9fa0640e2c5bab937527439f1a0d359b242880",
     ".gitignore": "9c341e9b720e40005ffa8f75188bbc0e79ef4fe469b6816aad05d9fe47cf22ed",
-    "README.md": "99918a71dfc09285a1bc2260b7def283381e4540a17db65ea4247f32e94f22f7",
+    "README.en.md": "e5aa34b70703f507380f65ba33e03c60925c50620e2fc8234a1453104ff43be4",
+    "README.md": "1691faa71ed9a6e8934977c6e8f64d830bf72fc8d1cd98044a674e9f68dae043",
     "SKILL.md": "648e53001c22b3ba07799ad4f015e1ad558b825be24e56f85db20ab7b5b10cb1",
     "agents/openai.yaml": "9f3cadbd8ed7ba0efeba00c736addc042d04c34199930a4da844c20c363fc4b2",
     "assets/workbench/browser_collector.py": "b8673d8fec122288d83c2a1e302a5a3ec7b447499d63659fd220dd0a0a6afcab",
