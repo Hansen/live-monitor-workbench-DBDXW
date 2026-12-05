@@ -1,0 +1,4 @@
+interface:
+  display_name: "直播监控工作台"
+  short_description: "在 macOS 管理抖音快手开播检测、自动录像、评论采集与异常恢复"
+  default_prompt: "使用 $live-monitor-workbench 在我的 Mac 上安装或检查直播监控工作台，并按我指定的账号采集。"

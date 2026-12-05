@@ -1,0 +1,2 @@
+streamget==4.0.10
+playwright==1.65.2

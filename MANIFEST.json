@@ -1,0 +1,43 @@
+{
+  "name": "live-monitor-workbench",
+  "version": "1.0.0",
+  "packaged_on": "2026-12-06",
+  "validation": {
+    "app_tests_passed": 47,
+    "skill_validator_passed": true,
+    "prepare_install_test_passed": true,
+    "dependency_download_install_tested": false,
+    "github_actions_executed": false
+  },
+  "sha256": {
+    ".github/workflows/test.yml": "dbef59e742607b0f38d568a20d9fa0640e2c5bab937527439f1a0d359b242880",
+    ".gitignore": "9c341e9b720e40005ffa8f75188bbc0e79ef4fe469b6816aad05d9fe47cf22ed",
+    "README.md": "99918a71dfc09285a1bc2260b7def283381e4540a17db65ea4247f32e94f22f7",
+    "SKILL.md": "648e53001c22b3ba07799ad4f015e1ad558b825be24e56f85db20ab7b5b10cb1",
+    "agents/openai.yaml": "9f3cadbd8ed7ba0efeba00c736addc042d04c34199930a4da844c20c363fc4b2",
+    "assets/workbench/browser_collector.py": "b8673d8fec122288d83c2a1e302a5a3ec7b447499d63659fd220dd0a0a6afcab",
+    "assets/workbench/browser_probe.py": "e9dcf26d9cf47b16c9d26521d54941993392604ae61ae95c8db5a84b836ad455",
+    "assets/workbench/kuaishou_resolver.py": "67f57bff916fee7e2d2cc17aeb3ea62a245e9d6abbc4a2498d5af92516003bb8",
+    "assets/workbench/requirements.txt": "9ef18cd2e7d27786eee0b1cf5133a0ff5b513f9eb493e4b5101baa2bef8c3cc0",
+    "assets/workbench/resolver.py": "755b8f8d7d45478cdedc705d0296f16fba66a427d309cf19639396cf44042d64",
+    "assets/workbench/server.py": "d78e06a8ed7ea208f95d79f53d259a37d68d04797e44025eac87921dee0ba565",
+    "assets/workbench/service_control.py": "2ad26f2d02304a5b79b412ab406dee1abf514d1c018d33418819f8e159d88113",
+    "assets/workbench/static/app.js": "b14bfad61d600d588975f37fce36e0ec4ebdbde6a23045f72a890fc50508f82d",
+    "assets/workbench/static/enhancements.js": "40d4708e4f9a50772add808e17cd00ddfe5fcf260f79dff3f9b156c71f613862",
+    "assets/workbench/static/index.html": "b404f8720acbe049dd206a5d64214a42fffec484de0da536d11b6c20d485155c",
+    "assets/workbench/static/style.css": "35b686932888f35b8268afe9260d67ff086ca012d6c5c45f5069cd7096417bc5",
+    "assets/workbench/supervisor.py": "8accc27a2895ecb949b5816667a31eb5f3cd02c0bd3aad9d7362823e6e4ae0d0",
+    "assets/workbench/tests/test_browser_probe.py": "181724786b76ee1e39b1a21ffc4674fc616ff7845aa7006a8b627c2928450031",
+    "assets/workbench/tests/test_comment_tracker.py": "a9a7ae2a2353f50c4902341b9dfe6384c0d20176b6740e480ab0d672e8b76987",
+    "assets/workbench/tests/test_kuaishou.py": "350e0f5b805c46d9a38fc546e1c13b62a25b9b9052acc2393260aa88b2aeb33f",
+    "assets/workbench/tests/test_supervisor.py": "283698f6108dca3acbe12cd406c33b9c873e445a8c5158b526c95c5517b2e5bf",
+    "assets/workbench/tests/test_workbench.py": "fe50c66474fec3e01b14bec8f1cea702401b6516c53a4340160e5342e2d3de46",
+    "assets/workbench/停止工作台.command": "ba95bd9e7f636f11cc8ad686fe23195630908d7c2c82af407ef08ba8fa8eb78d",
+    "assets/workbench/启动工作台.command": "795a5f36404aa01b8322b35d393042537408544c418d5df7d51812ac39337126",
+    "references/architecture.md": "4becceff87126ce9495dac11dc893fe6be71da9d3a20e54aca50aa60b2c7b653",
+    "references/operations.md": "8e97da4f96e4734b08d76589a9495dcb0b04e2a141c4e35f585c78ea8906278e",
+    "scripts/doctor.py": "7019eae564f5d5e91be7dcdfa2e56f9b33235c9384d488e0554b7cf05fd4273a",
+    "scripts/install.py": "77c92a7cae563b5d816bd47cfb68878ad9bedf5009344398baeb7f1612ffa2fe",
+    "scripts/validate_release.py": "bbc5b813d6490cc8c50400aa1c2d7cbd2d76349ce22b366f25d17e4f46873ffb"
+  }
+}
