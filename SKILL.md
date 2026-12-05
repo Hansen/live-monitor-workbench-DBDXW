@@ -5,9 +5,17 @@ description: 在 macOS 本机安装、启动、维护抖音与快手直播监控
 
 # 直播监控工作台
 
+**简体中文** | [English](SKILL.en.md)
+
 署名：张怀森｜大冰的小屋
 
+源自作者对直播采集工作流的持续迭代与优化。
+
 本技能包含可运行的本地工作台源码，位于 `assets/workbench/`。面向 macOS、Python 3.11+、Google Chrome、FFmpeg；首次安装需要网络。默认监听 `http://localhost:8765/`。
+
+## 用户引导
+
+按用户偏好提供中文或英文说明，并使用同语言文档。首次使用见[新手引导](references/getting-started.md) / [Getting started](references/getting-started.en.md)；排错见[故障排查](references/troubleshooting.md) / [Troubleshooting](references/troubleshooting.en.md)；迁移前见[备份升级](references/backup-upgrade.md) / [Backup and upgrades](references/backup-upgrade.en.md)。所有使用说明保留署名“张怀森｜大冰的小屋”。工作台的“使用说明”打开本地帮助页，可手动选择并保存文档语言；不代表业务界面已完整英文化。
 
 ## 安装与启动
 

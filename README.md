@@ -4,11 +4,27 @@
 
 **署名：张怀森｜大冰的小屋**
 
+源自作者对直播采集工作流的持续迭代与优化。
+
 在 Mac 上监控指定的抖音、快手直播账号：检测开播后自动录像，并采集页面可见评论与指标。包含可安装的 Codex Skill 和完整本地工作台源码，无需部署云端服务器。
 
 [下载发布包](https://github.com/Hansen/live-monitor-workbench-DBDXW/releases/latest) · [自动测试](https://github.com/Hansen/live-monitor-workbench-DBDXW/actions/workflows/test.yml) · [反馈问题](https://github.com/Hansen/live-monitor-workbench-DBDXW/issues)
 
 > 当前支持 **macOS**。工作台界面主要为中文，本页提供中英文使用说明。平台登录、验证码和限流可能阻止采集；不保证绝对不漏录或获取全部评论。
+
+## 使用文档与新手引导
+
+每份文档页首都有中英文切换入口，并保留署名“张怀森｜大冰的小屋”。
+
+| 想了解什么 | 文档 |
+| --- | --- |
+| 第一次安装、添加账号、验收第一场录像 | [新手引导](references/getting-started.md) |
+| 状态含义、启停、评论、素材、设置与 API | [日常操作](references/operations.md) |
+| 登录、限流、无评论或录像异常 | [故障排查](references/troubleshooting.md) |
+| 保护历史数据、迁移、升级或卸载 | [备份与升级](references/backup-upgrade.md) |
+| 实现细节与测试边界 | [维护说明](references/architecture.md) |
+
+工作台右上角“使用说明”打开本地双语帮助页，可选择简体中文 / English，同一浏览器会记住选择。这个选择只控制帮助文档，业务界面仍主要为中文。首次使用建议按“新手引导”完成一场真实直播的验收。
 
 ## 能做什么
 

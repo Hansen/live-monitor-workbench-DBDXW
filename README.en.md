@@ -4,11 +4,27 @@
 
 **Author: 张怀森｜大冰的小屋**
 
+Built through the author's ongoing iterations and improvements to the live capture workflow.
+
 Monitor selected Douyin and Kuaishou accounts on your Mac. When a successful check detects a live stream, the workbench can record it automatically and collect comments and metrics visible on the page. This repository includes an installable Codex Skill and the complete local application source. No cloud server is required.
 
 [Download a release](https://github.com/Hansen/live-monitor-workbench-DBDXW/releases/latest) · [Automated tests](https://github.com/Hansen/live-monitor-workbench-DBDXW/actions/workflows/test.yml) · [Report an issue](https://github.com/Hansen/live-monitor-workbench-DBDXW/issues)
 
 > Currently supports **macOS**. The application UI is primarily in Chinese; the documentation is available in Chinese and English. Login requirements, CAPTCHAs, and rate limits can prevent capture. Complete recordings and a complete comment history are not guaranteed.
+
+## Guides and onboarding
+
+Every usage document includes Chinese / English links and the credit “张怀森｜大冰的小屋”.
+
+| Task | Guide |
+| --- | --- |
+| First installation, account, and recording verification | [Getting started](references/getting-started.en.md) |
+| Status meanings, start / stop, comments, media, settings, and API | [Daily operations](references/operations.en.md) |
+| Login, rate limits, missing comments, or video problems | [Troubleshooting](references/troubleshooting.en.md) |
+| Preserve history, move, upgrade, or remove | [Backup and upgrades](references/backup-upgrade.en.md) |
+| Implementation and test boundaries | [Maintenance](references/architecture.en.md) |
+
+Top-right **使用说明** (Help) opens a local bilingual guide with a 简体中文 / English selector remembered in the same browser. This selects documentation language only; the business UI is still primarily Chinese. First-time users should verify a real session using the getting-started guide.
 
 ## Features
 
@@ -151,7 +167,7 @@ During Douyin recording, the workbench attempts to restore an exited comment win
 /bin/zsh "$HOME/Applications/LiveMonitorWorkbench/停止工作台.command"
 ```
 
-Stopping may take a moment. Wait for the service and its windows to exit before starting again; avoid repeated clicks. You can also open the runtime directory in Finder and double-click its start / stop `.command` files. See [operations](references/operations.md) (Chinese) for desktop shortcuts and optional login startup.
+Stopping may take a moment. Wait for the service and its windows to exit before starting again; avoid repeated clicks. You can also open the runtime directory in Finder and double-click its start / stop `.command` files. See [operations](references/operations.en.md) for desktop shortcuts and optional login startup.
 
 ## Troubleshooting
 
@@ -196,7 +212,7 @@ PYTHONDONTWRITEBYTECODE=1 "$HOME/Applications/LiveMonitorWorkbench/.venv/bin/pyt
 
 The 47 tests use temporary databases, mocked platform responses, and local video. They cover FFmpeg writes, comment deduplication and timing, Douyin window recovery, pause protection, and service recovery; they do not contact real live platforms. GitHub Actions runs the release check and these tests. See [the test page](https://github.com/Hansen/live-monitor-workbench-DBDXW/actions/workflows/test.yml) for the latest results. Passing tests does not prove that a real account has passed platform verification.
 
-After changing repository files, update the SHA-256 file list in `MANIFEST.json` before running the release check. See [architecture](references/architecture.md) and [operations](references/operations.md) for maintenance details (both currently in Chinese).
+After changing repository files, update the SHA-256 file list in `MANIFEST.json` before running the release check. See [architecture](references/architecture.en.md) and [operations](references/operations.en.md) for maintenance details.
 
 ## License and feedback
 
